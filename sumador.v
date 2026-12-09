@@ -6,5 +6,5 @@ module sumador (
     input  [7:0] b,
     output [8:0] suma
 );
-    assign suma = a - b;
+    assign suma = a + b;
 endmodule
