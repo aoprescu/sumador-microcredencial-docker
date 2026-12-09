@@ -4,7 +4,7 @@ WORKDIR /core
 
 RUN apt-get update && apt-get install -y --no-install-recommends \
         ca-certificates git build-essential autoconf gperf flex bison \
-        zlib1g-dev python3.11 python3.11-venv \
+        zlib1g-dev python3.11 python3.11-venv libpython3.11 \
     && rm -rf /var/lib/apt/lists/*
 
 ARG IVERILOG_VERSION=12_0
